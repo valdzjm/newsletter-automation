@@ -1,0 +1,12 @@
+anthropic
+tavily-python
+jinja2
+premailer
+matplotlib
+html2text
+python-dotenv
+requests
+Pillow
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

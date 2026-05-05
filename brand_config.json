@@ -1,0 +1,33 @@
+{
+  "brand_name": "JMV Automation",
+  "tagline": "Smarter Automation. Stronger Future.",
+  "website": "https://www.jmvautomation.com",
+  "colors": {
+    "deep_navy":  "#0A2342",
+    "royal_blue": "#1477FF",
+    "cyan_blue":  "#29CCFF",
+    "white":      "#FFFFFF",
+    "dark_gray":  "#4D4D4D",
+    "light_bg":   "#F4F6F9"
+  },
+  "fonts": {
+    "heading": "Montserrat",
+    "body":    "Inter",
+    "heading_fallback": "Georgia, serif",
+    "body_fallback":    "Arial, sans-serif"
+  },
+  "voice": ["Modern", "Smart", "Reliable"],
+  "logo_file": "Brand Logo.png",
+  "newsletter": {
+    "max_width_px": 600,
+    "content_padding_px": 32,
+    "header_bg": "#0A2342",
+    "accent_border": "#29CCFF",
+    "section_divider_color": "#1477FF",
+    "cta_bg": "#29CCFF",
+    "cta_text": "#0A2342",
+    "stat_bg": "#0A2342",
+    "stat_text": "#29CCFF",
+    "footer_bg": "#0A2342"
+  }
+}
